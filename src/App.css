@@ -1,0 +1,88 @@
+/* ===== Global Portfolio Background ===== */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #001f3f; /* Dark Blue background for entire portfolio */
+  color: #000000;; /* Default text color */
+  scroll-behavior: smooth;
+}
+
+/* Container to center and space content nicely */
+#root, .App {
+  background-color: #001f3f; /* Ensures React root follows the same bg */
+  min-height: 100vh;
+}
+
+/* Make each section look like cards over dark bg */
+section {
+  background-color: rgba(255, 255, 255, 0.05); /* Subtle transparent layer */
+  color: #ffffff;
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 1100px;
+  padding: 60px 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Section titles */
+h1, h2, h3 {
+  color: #00aaff;
+}
+
+/* Buttons */
+.btn {
+  background-color: #00aaff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0088cc;
+}
+
+/* Navbar and Footer contrast */
+.navbar, .footer {
+  background-color: #000d1a;
+  color: white;
+  padding: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+.nav-links a:hover {
+  color: #00aaff;
+}
+
+/* Contact form inputs */
+input, textarea {
+  background-color: #012a5e;
+  color: white;
+  border: 1px solid #00aaff;
+  border-radius: 6px;
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #ccc;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #00aaff;
+}
+
+
+
+
